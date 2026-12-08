@@ -1,0 +1,31 @@
+{
+  "stores": [
+    {
+      "name": "Seattle Coffee Gear",
+      "url": "https://www.seattlecoffeegear.com"
+    },
+    {
+      "name": "Whole Latte Love",
+      "url": "https://www.wholelattelove.com"
+    },
+    {
+      "name": "Espresso Outlet",
+      "url": "https://www.espressooutlet.com"
+    }
+  ],
+  "exclude_keywords": [
+    "open box",
+    "used",
+    "refurbished",
+    "demo",
+    "b-stock",
+    "pre-owned"
+  ],
+  "candidates_per_product": 3,
+  "min_fuzzy_score": 60,
+  "max_llm_checks": 150,
+  "min_confidence": 0.7,
+  "request_delay_sec": 1.5,
+  "max_pages_per_store": 4,
+  "output_dir": "output"
+}
